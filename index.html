@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laba4</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <section class="main-view">
+        <div class="container main-view-container">
+            <div class="main-text">
+                <img src="logo.png" alt="logo">
+                <p> </p>
+                <h2>С помощью нас вы сможете создать то, о чем <span>желаете!</span></h2>
+                <p>Наши специалисты всегда помогут Вам достичь огромных успехов. Мы верим в вас и сделаем это на 100%. Всё будет исполнено!</p>
+                <button class="btn" id="changeColorBtn">Узнать больше...</button>
+            </div>
+            <div class="main-image">
+                <img src="header-img.png" alt="logo">
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Что Вам необходимо?</h2>
+            <div class="services-blocks">
+                <div class="service-item" id="serviceItem1">
+                    <img src="f3.png" alt="logo">
+                    <h3>Первый блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+                <div class="service-item">
+                    <img src="f4.png" alt="logo">
+                    <h3>Второй блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+                <div class="service-item">
+                    <img src="f5.png" alt="logo">
+                    <h3>Третий блок</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+      <section class="product-order">
+        <div class="container">
+            <h2 class="section-title">Форма заказа продукта</h2>
+            <form class="product-order-form" id="productOrderForm">
+                <input type="text" id="productName" placeholder="Название продукта">
+                <input type="number" id="quantity" placeholder="Количество" min="1" max="100">
+                <input type="email" id="orderEmail" placeholder="Электронная почта">
+                <input type="tel" id="orderPhone" placeholder="Телефон">
+                <select id="deliveryType">
+                    <option value="">Выберите способ доставки</option>
+                    <option value="courier">Курьер</option>
+                    <option value="pickup">Самовывоз</option>
+                    <option value="post">Почта</option>
+                </select>
+                <textarea id="comments" placeholder="Комментарии к заказу" rows="4"></textarea>
+                <div class="form-group">
+                    <input type="checkbox" id="agreeTerms">
+                    <label for="agreeTerms">Я согласен с условиями обработки данных</label>
+                </div>
+                <button type="submit" class="btn">Оформить заказ</button>
+            </form>
+            <div id="orderResult" class="order-result"></div>
+        </div>
+    </section>
+
+
+<section class="callback">
+    <div class="container">
+        <h2 class="section-title">Форма заказа обратного звонка</h2>
+        <form class="callback-form" id="callbackForm">
+            <input type="text" name="name" placeholder="Имя" required minlength="2" maxlength="50"
+                pattern="^[А-Яа-яЁёA-Za-z\s-]+$" title="Пожалуйста, введите ваше имя (только буквы, пробел, дефис)">
+            <input type="email" name="email" placeholder="Электронная почта (Email)" required
+                title="Пожалуйста, введите корректный email адрес">
+            <input type="tel" name="phone" placeholder="Телефон" required 
+                pattern="[\+]\d{1,3}\d{7,12}" 
+                title="Формат: +код_страны номер (например: +79161234567)">
+            <input type="text" name="topic" placeholder="Какая тема Вас интересует?" required 
+                minlength="5" maxlength="200"
+                title="Пожалуйста, введите тему (минимум 5 символов)">
+            <button type="submit" class="btn">Отправить вопрос!</button>
+        </form>
+    </div>
+</section>
+
+<div id="callbackModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Данные формы обратного звонка</h3>
+        <div id="callbackModalContent"></div>
+        <button class="btn modal-btn" onclick="closeModal()">Закрыть</button>
+    </div>
+</div>
+       <footer>
+        <p>© Все на этом сайте защищено</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
